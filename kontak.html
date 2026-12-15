@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak Madu Kelulut Meratus - 2510020096</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">Madu<span>Meratus</span></a>
+    <button class="hamburger" id="hamburger" type="button" aria-label="Buka menu">&#9776;</button>
+    <nav>
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="produk.html">Produk</a></li>
+        <li><a href="pesan.html">Pesan</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="kontak.html" class="aktif">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="kontainer">
+    <h2 class="judul-bagian">Lokasi Cabang</h2>
+    <table class="tabel-produk">
+      <caption>Daftar Cabang &amp; Jam Buka Madu Kelulut Meratus</caption>
+      <thead>
+        <tr>
+          <th>Cabang</th>
+          <th>Alamat</th>
+          <th>Jam Buka</th>
+          <th>Telepon</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Cabang Meratus</td>
+          <td>Handil Bakti</td>
+          <td rowspan="2">08.00 - 17.00 WITA</td>
+          <td>082356780987</td>
+        </tr>
+        <tr>
+          <td>Cabang Banjarbaru</td>
+          <td>Sultan Adam</td>
+          <td>085780985185</td>
+        </tr>
+        <tr>
+          <td>Cabang Banjarmasin</td>
+          <td>Kayutangi</td>
+          <td>09.00 - 18.00 WITA</td>
+          <td>082172980768</td>
+        </tr>
+        <tr>
+          <td colspan="4"><em>Layanan pelanggan aktif setiap hari kerja.</em></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2 class="judul-bagian">Kritik dan Saran</h2>
+    <form class="form-pesan" action="#" method="post">
+      <fieldset>
+        <legend>Form Kritik &amp; Saran</legend>
+        <p>
+          <label for="nama-saran">Nama</label><br>
+          <input type="text" id="nama-saran" name="nama-saran" required>
+        </p>
+        <p>
+          <label for="email-saran">Email</label><br>
+          <input type="email" id="email-saran" name="email-saran" required>
+        </p>
+        <p>
+          <label for="kategori-saran">Kategori</label><br>
+          <select id="kategori-saran" name="kategori-saran" required>
+            <option value="produk">Produk</option>
+            <option value="pelayanan">Pelayanan</option>
+            <option value="pengiriman">Pengiriman</option>
+          </select>
+        </p>
+        <p>
+          Penilaian (1-5):<br>
+          <input type="radio" id="nilai1" name="penilaian" value="1" required>
+          <label for="nilai1">1</label>
+          <input type="radio" id="nilai2" name="penilaian" value="2">
+          <label for="nilai2">2</label>
+          <input type="radio" id="nilai3" name="penilaian" value="3">
+          <label for="nilai3">3</label>
+          <input type="radio" id="nilai4" name="penilaian" value="4">
+          <label for="nilai4">4</label>
+          <input type="radio" id="nilai5" name="penilaian" value="5">
+          <label for="nilai5">5</label>
+        </p>
+        <p>
+          <label for="saran">Saran</label><br>
+          <textarea id="saran" name="saran" rows="4" cols="40" required></textarea>
+        </p>
+        <p>
+          <input type="checkbox" id="setuju-dihubungi" name="setuju-dihubungi" required>
+          <label for="setuju-dihubungi">Saya bersedia dihubungi kembali terkait masukan ini</label>
+        </p>
+      </fieldset>
+      <p>
+        <button type="submit">Kirim Masukan</button>
+        <button type="reset">Ulangi</button>
+      </p>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Madu Kelulut Meratus &middot; Ahmad Rehan (2510020096)</p>
+  </footer>
+
+  <button type="button" id="btnKeAtas" class="ke-atas" aria-label="Ke atas">&#8593;</button>
+  <script src="js/script.js"></script>
+</body>
+</html>

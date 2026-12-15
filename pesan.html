@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesan Madu Kelulut Meratus - 2510020096</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">Madu<span>Meratus</span></a>
+    <button class="hamburger" id="hamburger" type="button" aria-label="Buka menu">&#9776;</button>
+    <nav>
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="produk.html">Produk</a></li>
+        <li><a href="pesan.html" class="aktif">Pesan</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="kontainer">
+    <h2 class="judul-bagian">Formulir Pemesanan</h2>
+    <form class="form-pesan" id="formPesan" action="#" method="post">
+      <fieldset>
+        <legend>Data Pemesan</legend>
+        <p>
+          <label for="nama">Nama Lengkap</label><br>
+          <input type="text" id="nama" name="nama" placeholder="contoh: Siti Aisyah" required>
+        </p>
+        <p>
+          <label for="email">Email</label><br>
+          <input type="email" id="email" name="email" placeholder="contoh: nama@email.com" required>
+        </p>
+        <p>
+          <label for="wa">Nomor WhatsApp</label><br>
+          <input type="tel" id="wa" name="wa" placeholder="08xxxxxxxxxx" required>
+        </p>
+        <p>
+          <label for="alamat">Alamat Pengantaran</label><br>
+          <textarea id="alamat" name="alamat" rows="3" cols="40" required></textarea>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Detail Pesanan</legend>
+        <p>
+          <label for="produk">Pilih Produk</label><br>
+          <select id="produk" name="produk">
+            <option value="50000">Madu Kelulut 250 ml - Rp50.000</option>
+            <option value="100000">Madu Kelulut 500 ml - Rp100.000</option>
+            <option value="75000">Propolis - Rp75.000</option>
+            <option value="75000">Bee Pollen - Rp75.000</option>
+          </select>
+        </p>
+        <p>
+          <label for="jumlah">Jumlah</label><br>
+          <input type="number" id="jumlah" name="jumlah" min="1" value="1">
+        </p>
+        <p>
+          <label for="tanggal">Tanggal Antar</label><br>
+          <input type="date" id="tanggal" name="tanggal" required>
+        </p>
+        <p>
+          Metode Pembayaran: <br>
+          <input type="radio" id="cod" name="bayar" value="cod" checked>
+          <label for="cod">Bayar di tempat (COD)</label><br>
+          <input type="radio" id="transfer" name="bayar" value="transfer">
+          <label for="transfer">Transfer bank</label>
+        </p>
+        <p>
+          <input type="checkbox" id="kartu" name="kartu">
+          <label for="kartu">Tambah kartu ucapan (gratis)</label>
+        </p>
+      </fieldset>
+
+      <p class="total">Total Bayar: <span id="total">Rp60.000</span></p>
+      <p id="rincianOngkir" class="rincian-ongkir">Subtotal: Rp50.000 + Ongkir: Rp10.000 (subtotal di bawah Rp100.000)</p>
+      <p id="pesanError" class="error"></p>
+
+      <p>
+        <button type="submit">Kirim Pesanan</button>
+        <button type="reset">Ulangi</button>
+      </p>
+    </form>
+
+    <div id="ringkasan" class="ringkasan"></div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Madu Kelulut Meratus &middot; Ahmad Rehan (2510020096)</p>
+  </footer>
+
+  <button type="button" id="btnKeAtas" class="ke-atas" aria-label="Ke atas">&#8593;</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
